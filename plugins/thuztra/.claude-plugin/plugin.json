@@ -8,6 +8,17 @@
   },
   "homepage": "https://thuztra.com/docs",
   "repository": "https://github.com/thuztra/claude-plugins",
+  "privacyPolicyUrl": "https://thuztra.com/privacy",
+  "termsOfServiceUrl": "https://thuztra.com/terms",
+  "supportUrl": "https://github.com/thuztra/claude-plugins/issues",
+  "documentationUrl": "https://thuztra.com/docs",
   "license": "Apache-2.0",
-  "keywords": ["backtesting", "quant", "overfitting", "curve-fitting", "python", "skill"]
+  "keywords": [
+    "backtesting",
+    "quant",
+    "overfitting",
+    "curve-fitting",
+    "python",
+    "skill"
+  ]
 }
