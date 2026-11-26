@@ -1,0 +1,13 @@
+{
+  "name": "thuztra",
+  "version": "0.1.0",
+  "description": "Teaches Claude Code to use the Thuztra desktop app: check data, scan for look-ahead, backtest Python strategies through Thuztra, and read its curve-fit verdict honestly. Skill only; the workflow needs the Thuztra app (Linux).",
+  "author": {
+    "name": "Thuztra",
+    "url": "https://thuztra.com"
+  },
+  "homepage": "https://thuztra.com/docs",
+  "repository": "https://github.com/thuztra/claude-plugins",
+  "license": "Apache-2.0",
+  "keywords": ["backtesting", "quant", "overfitting", "curve-fitting", "python", "skill"]
+}
