@@ -20,15 +20,13 @@ The plugin contains no Thuztra code, no binary and no MCP server. It is text onl
 
 ## What you need for the full workflow
 
-The skill guides Claude Code through Thuztra's own MCP tools (`lab_*`). Those tools come with the Thuztra desktop app, not with this plugin:
+The skill guides Claude Code through Thuztra's own tools (`lab_*`). Those tools come with the Thuztra desktop app, not with this plugin:
 
-1. Install the Thuztra desktop app for Linux (x86-64; Ubuntu 24.04 and 26.04). The Linux download is coming soon at https://thuztra.com/download.
+1. Install the Thuztra desktop app from https://thuztra.com/download. It is out now for Mac (Apple silicon) and Linux (.deb for Debian and Ubuntu, 64-bit). Windows is coming soon.
 2. Sign in with a free Thuztra Learn account.
-3. Connect Claude Code to Thuztra's MCP server, which the app installs:
+3. Open a new thread in Thuztra and pick Claude Code as the agent. Thuztra connects its tools itself.
 
-   ```
-   claude mcp add --scope user thuztra -- /opt/Thuztra/resources/engine/thuztra-mcp
-   ```
+Full setup: https://thuztra.com/agent-setup
 
 Without the app, the skill can still explain the method, but no backtest runs.
 
