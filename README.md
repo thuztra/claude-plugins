@@ -16,7 +16,7 @@ Thuztra is a research tool. It places no orders, has no broker connection, ships
 - `plugins/thuztra/skills/thuztra-backtest/SKILL.md`: the skill, in plain Markdown.
 - `plugins/thuztra/.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`: the manifests.
 
-The plugin contains no Thuztra code, no binary and no MCP server. It is text only.
+The plugin is text only. It contains no Thuztra code and no binary.
 
 ## What you need for the full workflow
 

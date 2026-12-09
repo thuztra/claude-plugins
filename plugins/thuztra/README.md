@@ -14,7 +14,7 @@ Thuztra is a research tool. It places no orders, has no broker connection, ships
 ## What it adds
 
 - The `thuztra-backtest` skill: when to use Thuztra, the order of its tools, the data contract, how to read the verdict, and what a pass does not prove.
-- Nothing else. This plugin is text only. It has no Thuztra code and no binary, and it adds no tools or servers.
+- Nothing else. This plugin is text only. It has no Thuztra code and no binary.
 
 ## What the full workflow needs
 
