@@ -22,7 +22,7 @@ The plugin is text only. It contains no Thuztra code and no binary.
 
 The skill guides Claude Code through Thuztra's own tools (`lab_*`). Those tools come with the Thuztra desktop app, not with this plugin:
 
-1. Install the Thuztra desktop app from https://thuztra.com/download. It is out now for Mac (Apple silicon) and Linux (.deb for Debian and Ubuntu, 64-bit). Windows is coming soon.
+1. Install the Thuztra desktop app from https://thuztra.com/download. It is out now for Mac (Apple silicon), Windows (from the Microsoft Store) and Linux (.deb for Debian and Ubuntu, 64-bit).
 2. Sign in with a free Thuztra Learn account.
 3. Open a new thread in Thuztra and pick Claude Code as the agent. Thuztra connects its tools itself.
 

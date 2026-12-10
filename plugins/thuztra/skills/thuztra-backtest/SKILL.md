@@ -25,7 +25,7 @@ Thuztra is a research tool. It places no orders, has no broker connection, ships
 ## Before you start
 
 - You need Thuztra's tools (names start with `lab_`). They are there when the user runs you inside a Thuztra thread. If you do not have them:
-  1. The user installs the Thuztra app from https://thuztra.com/download. It is out now for Mac (Apple silicon) and Linux (.deb for Debian and Ubuntu, 64-bit). Windows is coming soon.
+  1. The user installs the Thuztra app from https://thuztra.com/download. It is out now for Mac (Apple silicon), Windows (from the Microsoft Store) and Linux (.deb for Debian and Ubuntu, 64-bit).
   2. The user signs in to Thuztra with a free Thuztra Learn account.
   3. The user opens a new thread in Thuztra and picks you as the agent. Thuztra connects its tools itself.
   4. Full setup: https://thuztra.com/agent-setup

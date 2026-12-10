@@ -11,8 +11,8 @@
     {
       "name": "thuztra",
       "source": "./plugins/thuztra",
-      "description": "Teaches Claude Code to use the Thuztra desktop app: check data, scan for look-ahead, backtest through Thuztra, and read its curve-fit verdict honestly. Needs the Thuztra app (Mac or Linux).",
-      "version": "0.1.1",
+      "description": "Teaches Claude Code to use the Thuztra desktop app: check data, scan for look-ahead, backtest through Thuztra, and read its curve-fit verdict honestly. Needs the Thuztra app (Mac, Windows or Linux).",
+      "version": "0.1.2",
       "homepage": "https://thuztra.com/docs",
       "license": "Apache-2.0",
       "keywords": ["backtesting", "quant", "overfitting", "skill"],
