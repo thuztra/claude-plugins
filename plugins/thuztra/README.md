@@ -20,7 +20,7 @@ Thuztra is a research tool. It places no orders, has no broker connection, ships
 
 The skill uses Thuztra's tools (`lab_status`, `lab_open_project`, `lab_check_data`, `lab_register_idea`, `lab_scan`, `lab_backtest`, `lab_validate`, `lab_confirm`, `lab_confirm_result`, `lab_sign_in`). They come with the Thuztra app, not with this plugin:
 
-1. Install the Thuztra desktop app from https://thuztra.com/download. It is out now for Mac (Apple silicon) and Linux (.deb for Debian and Ubuntu, 64-bit). Windows is coming soon.
+1. Install the Thuztra desktop app from https://thuztra.com/download. It is out now for Mac (Apple silicon), Windows (from the Microsoft Store) and Linux (.deb for Debian and Ubuntu, 64-bit).
 2. Sign in with a free Thuztra Learn account.
 3. Open a new thread in Thuztra and pick Claude Code as the agent. Thuztra connects its tools itself.
 
