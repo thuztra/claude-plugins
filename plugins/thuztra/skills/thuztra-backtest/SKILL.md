@@ -26,7 +26,7 @@ Thuztra is a research tool. It places no orders, has no broker connection, ships
 
 1. The user installs the Thuztra app from https://thuztra.com/download. It is out now for Mac (Apple silicon), Windows (from the Microsoft Store) and Linux (.deb for Debian and Ubuntu, 64-bit).
 2. The user signs in to Thuztra with a free Thuztra Learn account. Every account gets 10 free backtests a month.
-3. The user opens a new thread in Thuztra and picks Claude Code as the agent. Inside that thread, Thuztra gives you its own step-by-step instructions. Follow them.
+3. The user opens a new thread in Thuztra and picks Claude Code as the agent.
 4. Full setup: https://thuztra.com/agent-setup
 
 Outside a Thuztra thread you can still explain the method below and prepare the data and the strategy file, but no backtest runs.
