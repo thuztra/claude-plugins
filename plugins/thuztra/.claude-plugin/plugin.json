@@ -1,6 +1,6 @@
 {
   "name": "thuztra",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Teaches Claude Code to use the Thuztra desktop app: check data, scan for look-ahead, backtest Python strategies through Thuztra, and read its curve-fit verdict honestly. Skill only; the workflow needs the Thuztra app (Mac, Windows or Linux).",
   "author": {
     "name": "Thuztra",

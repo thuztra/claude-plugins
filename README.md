@@ -20,11 +20,11 @@ The plugin is text only. It contains no Thuztra code and no binary.
 
 ## What you need for the full workflow
 
-The skill guides Claude Code through Thuztra's own tools (`lab_*`). Those tools come with the Thuztra desktop app, not with this plugin:
+The skill teaches the method; the backtests run in the Thuztra desktop app, which is not part of this plugin:
 
 1. Install the Thuztra desktop app from https://thuztra.com/download. It is out now for Mac (Apple silicon), Windows (from the Microsoft Store) and Linux (.deb for Debian and Ubuntu, 64-bit).
 2. Sign in with a free Thuztra Learn account.
-3. Open a new thread in Thuztra and pick Claude Code as the agent. Thuztra connects its tools itself.
+3. Open a new thread in Thuztra and pick Claude Code as the agent. Inside that thread, Thuztra gives Claude Code its own step-by-step instructions.
 
 Full setup: https://thuztra.com/agent-setup
 
