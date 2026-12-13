@@ -1,0 +1,19 @@
+# The plugin's text must pass the Claude plugin directory's "Directory policy"
+# word check: no commands or web addresses in plugin text. Read-only.
+name: plugin-text
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - run: python3 scripts/plugin_text_lint.py plugins/thuztra --marketplace .claude-plugin/marketplace.json
+      - run: python3 -m unittest discover -s tests -v
