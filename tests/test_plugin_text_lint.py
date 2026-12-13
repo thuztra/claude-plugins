@@ -49,6 +49,9 @@ FLAGGED = [
     ("!`date`", "skill-exec"),
     ("start a subagent", "agent-start"),
     ("run claude -p", "agent-start"),
+    ("See LICENSE", "exempt-file"),
+    ("the README has the steps", "exempt-file"),
+    ("the homepage field", "exempt-file"),
 ]
 
 # Plain text that must pass.
