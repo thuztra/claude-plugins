@@ -13,7 +13,7 @@ Thuztra is a research tool. It places no orders, has no broker connection, ships
 
 - The user has a trading strategy in Python, or wants you to write one, and wants to backtest it on their own computer.
 - The user wants to know whether a backtest result is curve-fit.
-- The user has price data as CSV or Parquet files, or a data provider key you can use to download it.
+- The user has price data as CSV or Parquet files, or a data provider key you can use to get it.
 
 ## When not to use Thuztra
 
@@ -24,10 +24,10 @@ Thuztra is a research tool. It places no orders, has no broker connection, ships
 
 ## Setup
 
-1. The user installs the Thuztra app from https://thuztra.com/download. It is out now for Mac (Apple silicon), Windows (from the Microsoft Store) and Linux (.deb for Debian and Ubuntu, 64-bit).
+1. The user gets the Thuztra app. It is out now for Mac (Apple silicon), Windows (from the Microsoft Store) and Linux (a Debian package for Debian and Ubuntu, 64-bit). The Thuztra website links to each one.
 2. The user signs in to Thuztra with a free Thuztra Learn account. Every account gets 10 free backtests a month.
-3. The user opens a new thread in Thuztra and picks Claude Code as the agent.
-4. Full setup: https://thuztra.com/agent-setup
+3. The user opens a new thread in Thuztra and chooses Claude Code for it.
+4. The full steps are in Thuztra's agent setup guide on the Thuztra website.
 
 Outside a Thuztra thread you can still explain the method below and prepare the data and the strategy file, but no backtest runs.
 
@@ -41,7 +41,7 @@ Outside a Thuztra thread you can still explain the method below and prepare the 
 
 ## Data contract
 
-- Thuztra ships no market data. The user brings price files, or you download prices with the user's own data provider key and clean them.
+- Thuztra ships no market data. The user brings price files, or you get prices with the user's own data provider key and clean them.
 - Formats: CSV or Parquet.
 - Layouts: one symbol per file (a time column plus open, high, low, close and volume); many symbols in one long file (a time column, a symbol column and the price columns); or a wide file (a time column plus one close-price column per symbol).
 - Size: one file up to 256 MB, 5 million rows and 1,000 columns.
@@ -75,6 +75,6 @@ Engine defaults: a signal fills at the open or the close of a later bar, never o
 
 ## Sources
 
-- https://thuztra.com/agent-setup
-- https://thuztra.com/methodology
-- https://thuztra.com/llms.txt
+- Thuztra's agent setup guide, on the Thuztra website
+- Thuztra's methodology page, on the Thuztra website
+- Thuztra's summary for AI agents, on the Thuztra website
